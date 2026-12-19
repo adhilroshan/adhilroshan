@@ -25,33 +25,33 @@
 
   <!-- Title & Category -->
   <text x="86" y="47" fill="#f0f6fc" font-size="22" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">orch</text>
-  <text x="86" y="66" fill="#8b949e" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" letter-spacing="0.8">CORE ARCHITECTURE</text>
+  <text x="86" y="66" fill="#8b949e" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" letter-spacing="0.8">AGENT ORCHESTRATION</text>
 
   <!-- Right Badge -->
   <rect x="472" y="28" width="144" height="26" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-  <text x="544" y="45" fill="#7ee787" font-size="10.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" letter-spacing="0.8" text-anchor="middle">AGENTIC WORKFLOWS</text>
+  <text x="544" y="45" fill="#7ee787" font-size="10.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" letter-spacing="0.8" text-anchor="middle">AGENT SKILL</text>
 
   <!-- Chevron -->
   <path d="M638 36 L646 36 L646 44 M646 36 L637 45" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Row 2: Description -->
-  <text x="24" y="112" fill="#c9d1d9" font-size="15" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Intelligent CLI orchestrator managing distributed multi-agent workflows,</text>
-  <text x="24" y="136" fill="#8b949e" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">providing autonomous task scheduling and real-time execution feedback.</text>
+  <text x="24" y="112" fill="#c9d1d9" font-size="15" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Multi-agent task orchestration for AI coding assistants, with dependency</text>
+  <text x="24" y="136" fill="#8b949e" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">gating, file ownership checks and isolated Git worktrees.</text>
 
   <!-- Row 3: Divider & Tags -->
   <line x1="24" y1="162" x2="656" y2="162" stroke="#21262d" stroke-width="1"/>
 
   <g transform="translate(24, 178)">
-    <rect x="0" y="0" width="94" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="47" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">TypeScript</text>
+    <rect x="0" y="0" width="96" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="48" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">JavaScript</text>
 
-    <rect x="104" y="0" width="76" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="142" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">Node.js</text>
+    <rect x="106" y="0" width="74" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="143" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">Node.js</text>
 
-    <rect x="190" y="0" width="92" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="236" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">AI Agents</text>
+    <rect x="190" y="0" width="89" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="234.5" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">AI Agents</text>
 
-    <rect x="292" y="0" width="104" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="344" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">Distributed</text>
+    <rect x="289" y="0" width="118" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="348" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">Git Worktrees</text>
   </g>
 </svg>

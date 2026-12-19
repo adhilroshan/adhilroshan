@@ -24,33 +24,33 @@
 
   <!-- Title & Category -->
   <text x="86" y="47" fill="#f0f6fc" font-size="22" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">onloq</text>
-  <text x="86" y="66" fill="#8b949e" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" letter-spacing="0.8">DESKTOP TELEMETRY</text>
+  <text x="86" y="66" fill="#8b949e" font-size="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" letter-spacing="0.8">LOCAL ACTIVITY LOGGER</text>
 
   <!-- Right Badge -->
   <rect x="472" y="28" width="144" height="26" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-  <text x="544" y="45" fill="#7ee787" font-size="10.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" letter-spacing="0.8" text-anchor="middle">SYSTEM MONITORING</text>
+  <text x="544" y="45" fill="#7ee787" font-size="10.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" letter-spacing="0.8" text-anchor="middle">PRIVACY-FIRST</text>
 
   <!-- Chevron -->
   <path d="M638 36 L646 36 L646 44 M646 36 L637 45" fill="none" stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Row 2: Description -->
-  <text x="24" y="112" fill="#c9d1d9" font-size="15" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Real-time desktop system monitoring &amp; intelligent process telemetry,</text>
-  <text x="24" y="136" fill="#8b949e" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">capturing hardware performance metrics, kernel events, and app traces.</text>
+  <text x="24" y="112" fill="#c9d1d9" font-size="15" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Logs app usage and code changes on your own machine, then writes</text>
+  <text x="24" y="136" fill="#8b949e" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">daily summaries with a local LLM through Ollama.</text>
 
   <!-- Row 3: Divider & Tags -->
   <line x1="24" y1="162" x2="656" y2="162" stroke="#21262d" stroke-width="1"/>
 
   <g transform="translate(24, 178)">
-    <rect x="0" y="0" width="64" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="32" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">Rust</text>
+    <rect x="0" y="0" width="67" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="33.5" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">Python</text>
 
-    <rect x="74" y="0" width="68" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="108" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">Tauri</text>
+    <rect x="77" y="0" width="67" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="110.5" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">Ollama</text>
 
-    <rect x="152" y="0" width="70" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="187" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">React</text>
+    <rect x="154" y="0" width="67" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="187.5" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">SQLite</text>
 
-    <rect x="232" y="0" width="94" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-    <text x="279" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">Telemetry</text>
+    <rect x="231" y="0" width="46" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <text x="254" y="18" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" text-anchor="middle">CLI</text>
   </g>
 </svg>
