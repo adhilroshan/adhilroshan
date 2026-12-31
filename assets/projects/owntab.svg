@@ -1,35 +1,9 @@
-<svg width="412" height="176" viewBox="0 0 412 176" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="cbg-owntab" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#121821" />
-      <stop offset="100%" stop-color="#0c1016" />
-    </linearGradient>
-    <radialGradient id="cg-owntab" cx="8%" cy="0%" r="58%">
-      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#3fb950" stop-opacity="0" />
-    </radialGradient>
-  </defs>
-  <rect x="0.75" y="0.75" width="410.5" height="174.5" rx="12" fill="url(#cbg-owntab)" stroke="#262f3d" stroke-width="1"/>
-  <rect x="0.75" y="0.75" width="410.5" height="174.5" rx="12" fill="url(#cg-owntab)"/>
-  <rect x="20" y="0.75" width="58" height="2.4" rx="1.2" fill="#3fb950"/>
-
-  <!-- Tag & Metric Pill -->
-  <circle cx="26" cy="28" r="3" fill="#3fb950"/>
-  <text x="36" y="31.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" font-weight="600" fill="#8b949e" letter-spacing="0.9">SOLO · PRIVATE</text>
-  <rect x="319" y="18" width="71" height="20" rx="10" fill="#132418" stroke="#245430" stroke-width="1"/>
-  <text x="354.5" y="31.5" font-family="ui-monospace, monospace" font-size="9.8" font-weight="600" fill="#3fb950" text-anchor="middle">v1.1.0 RC</text>
-
-  <!-- Title -->
-  <text x="22" y="66" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="750" fill="#f0f6fc" letter-spacing="-0.4">OwnTab</text>
-
-  <!-- Description -->
-  <text x="22" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="12.6" fill="#9ea7b3">Offline-first restaurant POS (EN/ML) with LAN main-till</text>
-  <text x="22" y="110" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="12.6" fill="#9ea7b3">authority, integer paise math, local OCR &amp; Android CI.</text>
-
-  <!-- Bottom Divider & Pills -->
-  <line x1="22" y1="124" x2="390" y2="124" stroke="#1e2632" stroke-width="1"/>
-  <g transform="translate(22, 134)"><rect width="59" height="21" rx="5" fill="#161b22" stroke="#28303d" stroke-width="1"/><text x="29.5" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#a8b3c2" text-anchor="middle">Flutter</text></g>
-  <g transform="translate(87, 134)"><rect width="90" height="21" rx="5" fill="#161b22" stroke="#28303d" stroke-width="1"/><text x="45.0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#a8b3c2" text-anchor="middle">Drift/SQLite</text></g>
-  <g transform="translate(183, 134)"><rect width="66" height="21" rx="5" fill="#161b22" stroke="#28303d" stroke-width="1"/><text x="33.0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#a8b3c2" text-anchor="middle">Riverpod</text></g>
-  <g transform="translate(255, 134)"><rect width="66" height="21" rx="5" fill="#161b22" stroke="#28303d" stroke-width="1"/><text x="33.0" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#a8b3c2" text-anchor="middle">Postgres</text></g>
+<svg width="414" height="134" viewBox="0 0 414 134" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="413" height="133" rx="8" fill="#10151c" stroke="#21262d" stroke-width="1"/>
+  <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="18.5" font-weight="650" fill="#f0f6fc" letter-spacing="-0.3">OwnTab</text>
+  <text x="394" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#7d8590" text-anchor="end" letter-spacing="0.6">SOLO · v1.1.0 RC</text>
+  <text x="20" y="61" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#8b949e">Offline-first restaurant POS (EN/ML) with</text>
+  <text x="20" y="79" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#8b949e">LAN till authority, paise math &amp; local OCR.</text>
+  <line x1="20" y1="98" x2="394" y2="98" stroke="#1b212a" stroke-width="1"/>
+  <text x="20" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" fill="#6e7681">Flutter · Drift/SQLite · Riverpod · Postgres</text>
 </svg>

@@ -1,9 +1,6 @@
-<svg width="272" height="108" viewBox="0 0 272 108" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.75" y="0.75" width="270.5" height="106.5" rx="10" fill="#0e131b" stroke="#262f3d" stroke-width="1"/>
-  <rect x="18" y="0.75" width="42" height="2" rx="1" fill="#a371f7"/>
-  <text x="18" y="25" font-family="ui-monospace, monospace" font-size="9.2" font-weight="600" fill="#a371f7" letter-spacing="0.8">QML · HYPRLAND</text>
-  <text x="254" y="25" font-family="-apple-system, sans-serif" font-size="12" fill="#6e7681" text-anchor="end">↗</text>
-  <text x="18" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16.5" font-weight="700" fill="#f0f6fc" letter-spacing="-0.25">omarchy-macos</text>
-  <text x="18" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.6" fill="#9ea7b3">macOS Sequoia-inspired Linux</text>
-  <text x="18" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.6" fill="#9ea7b3">desktop, menu bar &amp; installer.</text>
+<svg width="272" height="86" viewBox="0 0 272 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="271" height="85" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+  <text x="16" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" letter-spacing="-0.2">omarchy-macos  ↗</text>
+  <text x="16" y="49" font-family="ui-monospace, monospace" font-size="9.8" fill="#6e7681">QML · Hyprland</text>
+  <text x="16" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#8b949e">macOS Sequoia Linux desktop.</text>
 </svg>
