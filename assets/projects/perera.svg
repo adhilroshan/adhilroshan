@@ -1,9 +1,9 @@
-<svg width="414" height="134" viewBox="0 0 414 134" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.5" y="0.5" width="413" height="133" rx="8" fill="#10151c" stroke="#21262d" stroke-width="1"/>
-  <text x="20" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="18.5" font-weight="650" fill="#f0f6fc" letter-spacing="-0.3">Perera</text>
-  <text x="394" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#7d8590" text-anchor="end" letter-spacing="0.6">SOLO · E2E ENCRYPTED</text>
-  <text x="20" y="61" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#8b949e">Local-first task planner with on-device</text>
-  <text x="20" y="79" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#8b949e">LiteRT-LM, Mentor agent &amp; zero-trust relay.</text>
-  <line x1="20" y1="98" x2="394" y2="98" stroke="#1b212a" stroke-width="1"/>
-  <text x="20" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" fill="#6e7681">Tauri 2 · Svelte 5 · Rust · LiteRT-LM</text>
+<svg width="840" height="86" viewBox="0 0 840 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="840" height="86" rx="8" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="839" height="85" rx="8" fill="#10151c" stroke="#21262d" stroke-width="1"/>
+  <rect x="0.5" y="18" width="2.5" height="50" rx="1.25" fill="#30363d"/>
+  <text x="22" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="19" font-weight="650" fill="#f0f6fc" letter-spacing="-0.3">Perera</text>
+  <text x="818" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" fill="#7d8590" text-anchor="end" letter-spacing="0.8">SOLO · E2E ENCRYPTED</text>
+  <text x="22" y="61" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="13" fill="#9ea7b3">Local-first task planner (Android &amp; Linux) with on-device LiteRT-LM &amp; zero-trust relay.</text>
+  <text x="818" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6e7681" text-anchor="end">Tauri 2 · Svelte 5 · Rust · LiteRT-LM</text>
 </svg>

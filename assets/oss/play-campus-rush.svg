@@ -1,6 +1,6 @@
-<svg width="414" height="72" viewBox="0 0 414 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.5" y="0.5" width="413" height="71" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
-  <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" letter-spacing="-0.2">play-campus-rush  ↗</text>
-  <text x="396" y="29" font-family="ui-monospace, monospace" font-size="9.5" fill="#6e7681" text-anchor="end" letter-spacing="0.6">LIVE ON PAGES</text>
-  <text x="18" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" fill="#8b949e">Four single-file browser games.</text>
+<svg width="840" height="54" viewBox="0 0 840 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="839" height="53" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+  <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="600" fill="#e6edf3" letter-spacing="-0.2">play-campus-rush  ↗</text>
+  <text x="210" y="32" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="12.8" fill="#8b949e">Four single-file browser games hosted on GitHub Pages.</text>
+  <text x="820" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#6e7681" text-anchor="end" letter-spacing="0.7">LIVE ON PAGES</text>
 </svg>

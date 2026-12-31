@@ -1,6 +1,6 @@
-<svg width="272" height="86" viewBox="0 0 272 86" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.5" y="0.5" width="271" height="85" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
-  <text x="16" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3" letter-spacing="-0.2">omarchy-macos  ↗</text>
-  <text x="16" y="49" font-family="ui-monospace, monospace" font-size="9.8" fill="#6e7681">QML · Hyprland</text>
-  <text x="16" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11.5" fill="#8b949e">macOS Sequoia Linux desktop.</text>
+<svg width="840" height="54" viewBox="0 0 840 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="839" height="53" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+  <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15" font-weight="600" fill="#e6edf3" letter-spacing="-0.2">omarchy-macos  ↗</text>
+  <text x="210" y="32" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="12.8" fill="#8b949e">macOS Sequoia-inspired Linux desktop, menu bar &amp; installer.</text>
+  <text x="820" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#6e7681" text-anchor="end" letter-spacing="0.7">QML · HYPRLAND</text>
 </svg>
