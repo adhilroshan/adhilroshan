@@ -1,9 +1,0 @@
-<svg width="840" height="86" viewBox="0 0 840 86" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="840" height="86" rx="8" fill="#0d1117"/>
-  <rect x="0.5" y="0.5" width="839" height="85" rx="8" fill="#10151c" stroke="#21262d" stroke-width="1"/>
-  <rect x="0.5" y="18" width="2.5" height="50" rx="1.25" fill="#30363d"/>
-  <text x="22" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="19" font-weight="650" fill="#f0f6fc" letter-spacing="-0.3">Lorb</text>
-  <text x="818" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" fill="#7d8590" text-anchor="end" letter-spacing="0.8">TEAM · 752 COMMITS</text>
-  <text x="22" y="61" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="13" fill="#9ea7b3">Production EdTech platform — Cyra AI, finance/auth hardening, Play Store v1.1.6, 14 CI workflows.</text>
-  <text x="818" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#6e7681" text-anchor="end">Next.js · Convex · Drizzle · Android</text>
-</svg>

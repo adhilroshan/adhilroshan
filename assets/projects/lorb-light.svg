@@ -1,0 +1,8 @@
+<svg width="840" height="68" viewBox="0 0 840 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="0" y="30" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" fill="#71717a">01</text>
+  <text x="38" y="31" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="650" fill="#111111" letter-spacing="-0.35">Lorb</text>
+  <text x="205" y="30" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" fill="#71717a">Team · 752 commits</text>
+  <text x="840" y="30" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" fill="#52525b" text-anchor="end">Next.js, Convex, Drizzle</text>
+  <text x="38" y="53" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.2" fill="#52525b">EdTech platform: Cyra AI, finance/auth fixes, Android v1.1.6, 14 CI workflows.</text>
+  <line x1="0" y1="67" x2="840" y2="67" stroke="#d4d4d8" stroke-width="1"/>
+</svg>
