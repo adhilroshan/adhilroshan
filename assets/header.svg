@@ -25,20 +25,14 @@
   <g transform="translate(32, 24)">
     <circle cx="4" cy="6" r="3.5" fill="#238636" />
     <circle cx="4" cy="6" r="6.5" fill="#238636" fill-opacity="0.25" />
-    <text x="16" y="10" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#7d8590" letter-spacing="1.2">// SENIOR AI ENGINEER • FULL-STACK SYSTEMS</text>
-  </g>
-
-  <g transform="translate(642, 24)">
-    <rect x="0" y="0" width="86" height="20" rx="10" fill="#080b0f" stroke="#21262d" stroke-width="1"/>
-    <circle cx="12" cy="10" r="3" fill="#3fb950" />
-    <text x="22" y="13.5" font-family="ui-monospace, monospace" font-size="10" font-weight="600" fill="#3fb950">ONLINE</text>
+    <text x="16" y="10" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#7d8590" letter-spacing="1.2">// FULL-STACK • LOCAL-FIRST • AGENTIC SYSTEMS</text>
   </g>
 
   <!-- NAME -->
   <text x="32" y="80" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="38" font-weight="700" fill="#f0f6fc" letter-spacing="-0.6">Adhil Roshan</text>
 
   <!-- SUBTITLE -->
-  <text x="32" y="108" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="400" fill="#8b949e" letter-spacing="-0.1">Architecting autonomous agent workflows, local-first intelligence, and multi-platform systems.</text>
+  <text x="32" y="108" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="400" fill="#8b949e" letter-spacing="-0.1">Building production web platforms, offline-first apps, and Rust/Tauri AI tools.</text>
 
   <!-- STACK PILLS -->
   <g transform="translate(32, 126)">
@@ -51,18 +45,18 @@
       <text x="32" y="15" font-family="ui-monospace, monospace" font-size="11" font-weight="500" fill="#8b949e" text-anchor="middle">Python</text>
     </g>
     <g transform="translate(158, 0)">
-      <rect width="68" height="22" rx="4" fill="#161b22" stroke="#262c36" stroke-width="1"/>
-      <text x="34" y="15" font-family="ui-monospace, monospace" font-size="11" font-weight="500" fill="#8b949e" text-anchor="middle">PyTorch</text>
+      <rect width="58" height="22" rx="4" fill="#161b22" stroke="#262c36" stroke-width="1"/>
+      <text x="29" y="15" font-family="ui-monospace, monospace" font-size="11" font-weight="500" fill="#8b949e" text-anchor="middle">Rust</text>
     </g>
-    <g transform="translate(232, 0)">
+    <g transform="translate(222, 0)">
       <rect width="64" height="22" rx="4" fill="#161b22" stroke="#262c36" stroke-width="1"/>
       <text x="32" y="15" font-family="ui-monospace, monospace" font-size="11" font-weight="500" fill="#8b949e" text-anchor="middle">Flutter</text>
     </g>
-    <g transform="translate(302, 0)">
+    <g transform="translate(292, 0)">
       <rect width="58" height="22" rx="4" fill="#161b22" stroke="#262c36" stroke-width="1"/>
       <text x="29" y="15" font-family="ui-monospace, monospace" font-size="11" font-weight="500" fill="#8b949e" text-anchor="middle">Tauri</text>
     </g>
-    <g transform="translate(366, 0)">
+    <g transform="translate(356, 0)">
       <rect width="84" height="22" rx="4" fill="#161b22" stroke="#262c36" stroke-width="1"/>
       <text x="42" y="15" font-family="ui-monospace, monospace" font-size="11" font-weight="500" fill="#8b949e" text-anchor="middle">Agentic AI</text>
     </g>
