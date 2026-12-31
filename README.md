@@ -1,30 +1,24 @@
-<a href="https://adhilroshan.in">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-v8-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/header-v8-light.svg" /><img src="assets/header-v8-dark.svg" width="100%" alt="Adhil Roshan — I build software that works when the network drops, and AI tools built with guardrails, not blind prompts." /></picture>
+Hi, I'm Adhil. I build web platforms, offline-first apps, and desktop tools with TypeScript, Rust, Flutter, and Tauri.
+
+[Website](https://adhilroshan.in) · [LinkedIn](https://www.linkedin.com/in/adhilroshan/) · [X](https://twitter.com/adhilroshann) · [Email](mailto:adhilchra@gmail.com) · [Telegram](https://t.me/adhil_roshan)
+
+### Work
+
+- **Lorb** *(team, private)* — Core contributor (752 commits) on an EdTech platform. Worked on Cyra AI features, finance/auth fixes, Android release `v1.1.6`, and CI workflows. `Next.js` `Convex` `Drizzle`
+- **Synk** *(team, private)* — #1 contributor (248 commits) on a Cloudflare Workers workspace and live MCP server. Built the Capacitor mobile shell, search, and Nyx AI entry point. `CF Workers` `MCP` `Supabase`
+- **[GitDesk AI](https://github.com/adhilroshan/gitdesk)** *(solo, public site)* — Desktop Git client (`v0.1.9`) with multi-agent review, static secret/import checks, merge conflict resolution, and LSP diagnostics. `Tauri v2` `Rust` `React 19`
+- **OwnTab** *(solo, private)* — Offline-first restaurant POS (English/Malayalam) with local Wi-Fi till sync, integer paise math, and local menu OCR (`v1.1.0` RC). `Flutter` `SQLite` `Postgres`
+- **Sylo** *(solo, private)* — Order-to-dispatch portal with role-scoped auth, shared Zod contracts, FIFO allocation, and Tally reconciliation. `NestJS` `TanStack` `Prisma`
+- **Perera** *(solo, private)* — E2E-encrypted task planner for Android and Linux with on-device `LiteRT-LM` and a Cloudflare Workers relay. `Tauri 2` `Svelte 5` `Rust`
+
+<a href="https://github.com/adhilroshan/gitdesk">
+  <img src="assets/gitdesk.png" width="100%" alt="GitDesk AI desktop client showing repository status, branch controls, recent commits, and AI review panel." />
 </a>
 
-<p><a href="https://adhilroshan.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/website-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/links/website-light.svg" /><img src="assets/links/website-dark.svg" alt="WEBSITE ↗" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/adhilroshan/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/links/linkedin-light.svg" /><img src="assets/links/linkedin-dark.svg" alt="LINKEDIN ↗" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://twitter.com/adhilroshann"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/links/x-light.svg" /><img src="assets/links/x-dark.svg" alt="X ↗" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="mailto:adhilchra@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/links/email-light.svg" /><img src="assets/links/email-dark.svg" alt="EMAIL ↗" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://t.me/adhil_roshan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/telegram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/links/telegram-light.svg" /><img src="assets/links/telegram-dark.svg" alt="TELEGRAM ↗" /></picture></a></p>
+### Open Source
 
-<br/>
-
-<sub>SELECTED WORK</sub>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/lorb-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/lorb-light.svg" /><img src="assets/projects/lorb-dark.svg" width="100%" alt="01 Lorb (Team, 752 commits): Core engineer on a live EdTech platform — Cyra AI, ledger and auth fixes, Play Store v1.1.6. Next.js, Convex, Drizzle." /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/synk-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/synk-light.svg" /><img src="assets/projects/synk-dark.svg" width="100%" alt="02 Synk (Team, #1 contributor): Edge-native workspace and live MCP server. Built the Capacitor app, search, and Nyx AI. CF Workers, MCP, Supabase." /></picture>
-<a href="https://github.com/adhilroshan/gitdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/gitdesk-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/gitdesk-light.svg" /><img src="assets/projects/gitdesk-dark.svg" width="100%" alt="03 GitDesk AI (Solo, Public): Desktop Git client with multi-agent review, secret scanning, conflict checks, and LSP. Tauri v2, Rust, React 19." /></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/owntab-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/owntab-light.svg" /><img src="assets/projects/owntab-dark.svg" width="100%" alt="04 OwnTab (Solo, Private): Offline-first restaurant POS (EN/ML) — local Wi-Fi till authority, paise math, OCR. Flutter, SQLite, Postgres." /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/sylo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/sylo-light.svg" /><img src="assets/projects/sylo-dark.svg" width="100%" alt="05 Sylo (Solo, Private): Order-to-dispatch portal with scoped auth, FIFO allocation, and Tally reconciliation. NestJS, TanStack, Prisma." /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/perera-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/projects/perera-light.svg" /><img src="assets/projects/perera-dark.svg" width="100%" alt="06 Perera (Solo, Private): E2E-encrypted task planner for Android and Linux with on-device LiteRT-LM sync. Tauri 2, Svelte 5, Rust." /></picture>
-
-<br/>
-
-<sub>OPEN SOURCE</sub>
-
-<a href="https://github.com/adhilroshan/excalihub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/excalihub-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/oss/excalihub-light.svg" /><img src="assets/oss/excalihub-dark.svg" width="100%" alt="ExcaliHub: Keep Excalidraw drawings synced to your own private GitHub repo. Chrome MV3." /></picture></a>
-<a href="https://github.com/adhilroshan/code2llm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/code2llm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/oss/code2llm-light.svg" /><img src="assets/oss/code2llm-dark.svg" width="100%" alt="code2llm: Turn any codebase into clean LLM context locally — zero API keys. Python, 5 stars." /></picture></a>
-<a href="https://github.com/adhilroshan/omarchy-macos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/omarchy-macos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/oss/omarchy-macos-light.svg" /><img src="assets/oss/omarchy-macos-dark.svg" width="100%" alt="omarchy-macos: macOS Sequoia-style Hyprland shell, menu bar, and installer. QML, Lua." /></picture></a>
-<a href="https://github.com/adhilroshan/droply"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/droply-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/oss/droply-light.svg" /><img src="assets/oss/droply-dark.svg" width="100%" alt="droply: Self-hosted yt-dlp and FFmpeg downloader for YouTube and Reels. Node, Express." /></picture></a>
-<a href="https://github.com/adhilroshan/play-campus-rush"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/play-campus-rush-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/oss/play-campus-rush-light.svg" /><img src="assets/oss/play-campus-rush-dark.svg" width="100%" alt="play-campus-rush: Four quick single-file browser games on GitHub Pages. HTML, Canvas." /></picture></a>
-
-<br/>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-v8-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/footer-v8-light.svg" /><img src="assets/footer-v8-dark.svg" width="100%" alt="Most of my best work lives in private repos. Want to talk architecture, trade-offs, or build something worth shipping? Say hello. Stack: TypeScript, Rust, Python, Dart, Kotlin, React, Next.js, SvelteKit, TanStack, Tauri v2, Flutter, Capacitor, Expo, CF Workers, Durable Objects, PostgreSQL, SQLite, Convex, MCP, LiteRT-LM, Playwright." /></picture>
+- [ExcaliHub](https://github.com/adhilroshan/excalihub) — Chrome extension syncing Excalidraw drawings to a private GitHub repo with AI canvas tools.
+- [code2llm](https://github.com/adhilroshan/code2llm) *(★5)* — Python CLI that packs a codebase locally for LLMs without an API key.
+- [omarchy-macos](https://github.com/adhilroshan/omarchy-macos) — Hyprland/QML config, menu bar, and installer for a macOS-style Linux desktop.
+- [droply](https://github.com/adhilroshan/droply) — Self-hosted `yt-dlp` and FFmpeg downloader PWA.
+- [play-campus-rush](https://github.com/adhilroshan/play-campus-rush) — Four single-file browser games hosted on GitHub Pages.
