@@ -1,6 +1,23 @@
-<svg width="840" height="118" viewBox="0 0 840 118" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="54" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="50" font-weight="700" fill="#ededed" letter-spacing="-1.8">Adhil Roshan</text>
-  <circle cx="834" cy="46" r="5" fill="#ff453a"/>
-  <text x="0" y="88" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" fill="#8e8e93" letter-spacing="-0.15">Software engineer in Kerala. I build web platforms, offline-first apps, and Rust/Tauri tools.</text>
-  <line x1="0" y1="116" x2="840" y2="116" stroke="#ededed" stroke-width="1.5"/>
+<svg width="840" height="146" viewBox="0 0 840 146" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <line x1="0" y1="0.75" x2="840" y2="0.75" stroke="#ededed" stroke-width="1.5"/>
+
+  <!-- Top editorial meta bar -->
+  <text x="0" y="24" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" fill="#636366" letter-spacing="1.2">ADHILROSHAN</text>
+  <text x="840" y="24" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" fill="#636366" text-anchor="end" letter-spacing="1.2">KERALA, IN  ·  EST. 2021</text>
+
+  <!-- Bold display masthead -->
+  <text x="-2" y="88" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="56" font-weight="750" fill="#ededed" letter-spacing="-2.4">Adhil Roshan</text>
+
+  <!-- Minimal geometric mark (right-aligned precision emblem, Swiss poster feel) -->
+  <g transform="translate(768, 44)">
+    <rect x="0" y="0" width="72" height="52" stroke="#2c2c2e" stroke-width="1"/>
+    <line x1="0" y1="52" x2="72" y2="0" stroke="#2c2c2e" stroke-width="1"/>
+    <circle cx="56" cy="14" r="5" fill="#ff453a"/>
+    <text x="9" y="42" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#636366">AR</text>
+  </g>
+
+  <!-- Plain human descriptor -->
+  <text x="0" y="122" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#8e8e93" letter-spacing="-0.1">Web platforms, offline-first apps, and Rust/Tauri tools — built to survive real use.</text>
+
+  <line x1="0" y1="145.25" x2="840" y2="145.25" stroke="#2c2c2e" stroke-width="1"/>
 </svg>

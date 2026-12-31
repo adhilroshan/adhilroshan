@@ -1,12 +1,12 @@
 <a href="https://adhilroshan.in">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=5" /><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=5" /><img src="assets/header-dark.svg?v=5" width="100%" alt="Adhil Roshan — Software engineer in Kerala. Web platforms, offline-first apps, and Rust/Tauri tools." /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=6" /><img src="assets/header-dark.svg?v=6" width="100%" alt="Adhil Roshan — Web platforms, offline-first apps, and Rust/Tauri tools." /></picture>
 </a>
 
 <p>
-  <a href="https://adhilroshan.in">adhilroshan.in</a> &nbsp;·&nbsp;
+  <a href="https://adhilroshan.in">Website</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/adhilroshan/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://twitter.com/adhilroshann">X</a> &nbsp;·&nbsp;
-  <a href="mailto:adhilchra@gmail.com">adhilchra@gmail.com</a> &nbsp;·&nbsp;
+  <a href="mailto:adhilchra@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://t.me/adhil_roshan">Telegram</a>
 </p>
 
@@ -33,6 +33,4 @@
 
 <br/>
 
-<sub>STACK</sub>
-
-TypeScript · Rust · Python · Dart · Kotlin — React, Next.js, SvelteKit, TanStack, Tauri v2, Flutter, Capacitor, NestJS, Cloudflare Workers, PostgreSQL, SQLite/Drift, Convex, Supabase, MCP, LiteRT-LM, Playwright.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=6" /><img src="assets/footer-dark.svg?v=6" width="100%" alt="Stack: TypeScript, Rust, Python, Dart, Kotlin, React, Next.js, SvelteKit, TanStack, Tauri v2, Flutter, Capacitor, Expo, Cloudflare Workers, Durable Objects, PostgreSQL, SQLite, Convex, MCP, LiteRT-LM. Updated December 2026." /></picture>
