@@ -1,0 +1,8 @@
+<svg width="412" height="90" viewBox="0 0 412 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="410.5" height="88.5" rx="10" fill="#0e131b" stroke="#262f3d" stroke-width="1"/>
+  <rect x="18" y="0.75" width="46" height="2" rx="1" fill="#39c5cf"/>
+  <text x="18" y="25" font-family="ui-monospace, monospace" font-size="9.2" font-weight="600" fill="#39c5cf" letter-spacing="0.8">LIVE PLAYGROUND</text>
+  <text x="392" y="25" font-family="-apple-system, sans-serif" font-size="12" fill="#6e7681" text-anchor="end">↗</text>
+  <text x="18" y="49" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16.5" font-weight="700" fill="#f0f6fc" letter-spacing="-0.25">play-campus-rush</text>
+  <text x="18" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" fill="#9ea7b3">Four single-file browser games hosted on GitHub Pages.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg width="412" height="176" viewBox="0 0 412 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cbg-sylo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121821" />
+      <stop offset="100%" stop-color="#0c1016" />
+    </linearGradient>
+    <radialGradient id="cg-sylo" cx="8%" cy="0%" r="58%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="410.5" height="174.5" rx="12" fill="url(#cbg-sylo)" stroke="#262f3d" stroke-width="1"/>
+  <rect x="0.75" y="0.75" width="410.5" height="174.5" rx="12" fill="url(#cg-sylo)"/>
+  <rect x="20" y="0.75" width="58" height="2.4" rx="1.2" fill="#58a6ff"/>
+
+  <!-- Tag & Metric Pill -->
+  <circle cx="26" cy="28" r="3" fill="#58a6ff"/>
+  <text x="36" y="31.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" font-weight="600" fill="#8b949e" letter-spacing="0.9">SOLO · PRIVATE</text>
+  <rect x="289" y="18" width="101" height="20" rx="10" fill="#142133" stroke="#294b78" stroke-width="1"/>
+  <text x="339.5" y="31.5" font-family="ui-monospace, monospace" font-size="9.8" font-weight="600" fill="#58a6ff" text-anchor="middle">Enterprise ERP</text>
+
+  <!-- Title -->
+  <text x="22" y="66" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="750" fill="#f0f6fc" letter-spacing="-0.4">Sylo</text>
+
+  <!-- Description -->
+  <text x="22" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="12.6" fill="#9ea7b3">Order-to-dispatch portal with role/unit auth, shared Zod</text>
+  <text x="22" y="110" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, sans-serif" font-size="12.6" fill="#9ea7b3">contracts, FIFO backorder logic &amp; Tally reconciliation.</text>
+
+  <!-- Bottom Divider & Pills -->
+  <line x1="22" y1="124" x2="390" y2="124" stroke="#1e2632" stroke-width="1"/>
+  <g transform="translate(22, 134)"><rect width="53" height="21" rx="5" fill="#161b22" stroke="#28303d" stroke-width="1"/><text x="26.5" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#a8b3c2" text-anchor="middle">NestJS</text></g>
+  <g transform="translate(81, 134)"><rect width="103" height="21" rx="5" fill="#161b22" stroke="#28303d" stroke-width="1"/><text x="51.5" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#a8b3c2" text-anchor="middle">TanStack Start</text></g>
+  <g transform="translate(190, 134)"><rect width="53" height="21" rx="5" fill="#161b22" stroke="#28303d" stroke-width="1"/><text x="26.5" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#a8b3c2" text-anchor="middle">Prisma</text></g>
+  <g transform="translate(249, 134)"><rect width="35" height="21" rx="5" fill="#161b22" stroke="#28303d" stroke-width="1"/><text x="17.5" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#a8b3c2" text-anchor="middle">Zod</text></g>
+</svg>

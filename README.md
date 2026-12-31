@@ -14,43 +14,80 @@
 
 </div>
 
-I build **production web platforms**, **offline-first mobile/desktop apps**, and **Rust/Tauri AI tooling** — focused on reliability, local-first privacy, and deterministic guardrails around LLMs.
-
----
-
 ### Selected Work
 
-| Project | Type | What It Is | Stack |
-|---|---|---|---|
-| **Lorb** | Team · Private | Core contributor (**752 commits**) on a multi-app EdTech platform — Cyra AI features, finance/ledger & auth hardening, Android Play Store release (`v1.1.6`), and 14 CI/CD workflows. | Next.js, Convex, Drizzle, Android |
-| **Synk** | Team · Private | **#1 contributor (248 commits)** on a multi-worker workspace and production MCP server; built the Capacitor mobile shell, haptics, floating search, and Nyx AI entry point. | Cloudflare Workers, MCP, Capacitor, Supabase |
-| [**GitDesk AI**](https://github.com/adhilroshan/gitdesk) | Solo · Public site | Cross-platform desktop Git client (`v0.1.9`) with multi-agent code review, static secret/import guardrails, AI merge conflict pipeline, LSP diagnostics, and Windows releases. | Tauri v2, Rust, `git2`, React 19 |
-| **OwnTab** | Solo · Private | Offline-first restaurant & café POS (English/Malayalam) with local Wi-Fi main-till authority, integer paise money math, local Tesseract menu OCR, and Android CI (`v1.1.0` RC). | Flutter, Drift/SQLite, Riverpod, Node/Postgres |
-| **Sylo** | Solo · Private | Order-to-dispatch operations portal with role/unit-scoped auth, shared Zod contracts, FIFO backorder allocation, and Tally ERP inventory reconciliation. | pnpm monorepo, NestJS, TanStack Start, Prisma |
-| **Perera** | Solo · Private | Local-first, E2E-encrypted task planner for Android & Linux with on-device `LiteRT-LM`, tool-using Mentor agent, and zero-trust Cloudflare Workers relay. | Tauri 2, Svelte 5, Rust, Kotlin, Durable Objects |
+<table>
+  <tr>
+    <td width="50%">
+      <img src="assets/projects/lorb.svg" alt="Lorb (Team, Private, 752 commits): Production EdTech platform with Cyra AI features, finance and auth hardening, Play Store v1.1.6 release, and 14 CI workflows. Stack: Next.js, Convex, Drizzle, Android." />
+    </td>
+    <td width="50%">
+      <img src="assets/projects/synk.svg" alt="Synk (Team, Private, #1 contributor, 248 commits): Multi-worker workspace and live MCP server on Cloudflare Workers, Capacitor mobile shell, haptics, search, and Nyx AI pill." />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/adhilroshan/gitdesk">
+        <img src="assets/projects/gitdesk.svg" alt="GitDesk AI (Solo, Public site, v0.1.9): Desktop Git client with multi-agent code review, static secret and import guardrails, conflict pipeline, and LSP checks. Stack: Tauri v2, Rust, git2, React 19." />
+      </a>
+    </td>
+    <td width="50%">
+      <img src="assets/projects/owntab.svg" alt="OwnTab (Solo, Private, v1.1.0 RC): Offline-first restaurant POS (English/Malayalam) with LAN main-till authority, integer paise math, local OCR, and Android CI. Stack: Flutter, Drift/SQLite, Riverpod, Postgres." />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="assets/projects/sylo.svg" alt="Sylo (Solo, Private, Enterprise ERP): Order-to-dispatch portal with role/unit auth, shared Zod contracts, FIFO backorder logic, and Tally reconciliation. Stack: NestJS, TanStack Start, Prisma, Zod." />
+    </td>
+    <td width="50%">
+      <img src="assets/projects/perera.svg" alt="Perera (Solo, Private, E2E Encrypted): Local-first task planner for Android and Linux with on-device LiteRT-LM, Mentor agent, and zero-trust Cloudflare relay. Stack: Tauri 2, Svelte 5, Rust, LiteRT-LM." />
+    </td>
+  </tr>
+</table>
 
----
+### Open Source &amp; Public Tools
 
-### Open Source & Public Tools
+<table>
+  <tr>
+    <td width="33.3%">
+      <a href="https://github.com/adhilroshan/excalihub">
+        <img src="assets/oss/excalihub.svg" alt="ExcaliHub (Chrome MV3): Excalidraw to private GitHub sync with OAuth Device Flow and AI canvas tools." />
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="https://github.com/adhilroshan/code2llm">
+        <img src="assets/oss/code2llm.svg" alt="code2llm (5 stars, Python CLI): Pack codebases into LLM chunks locally with no API key needed." />
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="https://github.com/adhilroshan/omarchy-macos">
+        <img src="assets/oss/omarchy-macos.svg" alt="omarchy-macos (QML, Hyprland): macOS Sequoia-inspired Linux desktop, menu bar, and installer." />
+      </a>
+    </td>
+  </tr>
+</table>
 
-- [**ExcaliHub**](https://github.com/adhilroshan/excalihub) — Chrome MV3 extension syncing Excalidraw drawings to a private GitHub repo via OAuth Device Flow, with cached thumbnails and streaming AI canvas tools.
-- [**code2llm**](https://github.com/adhilroshan/code2llm) *(★5)* — Python CLI that packs codebases into LLM-ready chunks with no API key required.
-- [**omarchy-macos**](https://github.com/adhilroshan/omarchy-macos) — QML plugins, Hyprland configs, frosted glass menu bar, Spotlight launcher, and installer script for a macOS Sequoia-inspired Linux desktop ([dark](https://github.com/adhilroshan/omarchy-sequoia) / [light](https://github.com/adhilroshan/omarchy-sequoia-light) themes).
-- [**droply**](https://github.com/adhilroshan/droply) — Local/self-hosted Express 5 + `yt-dlp` + FFmpeg PWA for downloading YouTube videos and public Instagram Reels.
-- [**play-campus-rush**](https://github.com/adhilroshan/play-campus-rush) — Live GitHub Pages suite of four single-file browser games.
-
----
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/adhilroshan/droply">
+        <img src="assets/oss/droply.svg" alt="droply (Self-hosted PWA): Local Express 5, yt-dlp, and FFmpeg downloader for YouTube and Reels." />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/adhilroshan/play-campus-rush">
+        <img src="assets/oss/play-campus-rush.svg" alt="play-campus-rush (Live Playground): Four single-file browser games hosted on GitHub Pages." />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### Core Stack
 
-- **Languages:** TypeScript, Rust, Python, Dart, Kotlin
-- **Web & Desktop:** React, Next.js, SvelteKit, TanStack Start, Tauri v2, Tailwind CSS
-- **Mobile:** Flutter (Drift/SQLite), Capacitor, React Native / Expo
-- **Backend & Data:** NestJS, Node.js, Cloudflare Workers & Durable Objects, PostgreSQL, Prisma, Drizzle, Convex, Supabase, SQLite
-- **AI & Tooling:** Agentic workflows, MCP servers, on-device SLMs (`LiteRT-LM`), Ollama, Playwright, Vitest, GitHub Actions
-
----
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Core Stack — Languages: TypeScript, Rust, Python, Dart, Kotlin. Web and Desktop: React, Next.js, SvelteKit, TanStack Start, Tauri v2. Mobile and Edge: Flutter, Capacitor, Expo, Cloudflare Workers, Durable Objects. Data, AI and QA: PostgreSQL, SQLite/Drift, Convex, MCP, LiteRT-LM." />
+</p>
 
 <p align="center">
-  Full write-ups &amp; experiments: <a href="https://adhilroshan.in"><strong>adhilroshan.in</strong></a> · Reach out at <a href="mailto:adhilchra@gmail.com"><strong>adhilchra@gmail.com</strong></a>
+  <sub>Full case studies at <a href="https://adhilroshan.in"><strong>adhilroshan.in</strong></a> · Reach out at <a href="mailto:adhilchra@gmail.com"><strong>adhilchra@gmail.com</strong></a></sub>
 </p>
